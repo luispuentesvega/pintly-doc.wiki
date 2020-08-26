@@ -1,3 +1,3 @@
+![](https://drive.google.com/file/d/1Mn2XFjQbv0vVR5ieFy7LXWOzDiYwjZcj/view?usp=sharing)
 
-![](https://viewer.diagrams.net/?highlight=0000ff&edit=_blank&layers=1&nav=1#G17DRTQjsgBoFddB65QM-RT6FGQyHCUlzl)
 The Architect is composed by the next components:
