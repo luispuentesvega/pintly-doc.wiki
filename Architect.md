@@ -1,0 +1,1 @@
+The Architect is composed by the next components:
