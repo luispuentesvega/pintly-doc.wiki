@@ -1,3 +1,3 @@
-![](https://drive.google.com/file/d/1Mn2XFjQbv0vVR5ieFy7LXWOzDiYwjZcj/view?usp=sharing)
+![Architect](https://pintly-docs.s3-us-west-2.amazonaws.com/ArchitectStack+Pintly.png)
 
 The Architect is composed by the next components:
